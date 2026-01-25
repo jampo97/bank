@@ -1,0 +1,527 @@
+[
+ {
+  "operation": {
+   "operation_date": "18.11.2021 21:15:27",
+   "operation_sum": "-200.0",
+   "operation_currency": "RUB"
+  },
+  "payment": {
+   "payment_date": "19.11.2021",
+   "payment_sum": "-200.0",
+   "payment_currency": "RUB"
+  },
+  "card_number": "nan",
+  "status": "OK",
+  "category_name": "Мобильная связь",
+  "category_core": "nan",
+  "description": "Тинькофф Мобайл +7 995 555-55-55",
+  "cashback": "nan",
+  "bonus": "2",
+  "round": "0",
+  "operation_sum_round": "200.0"
+ },
+ {
+  "operation": {
+   "operation_date": "18.11.2021 21:15:27",
+   "operation_sum": "200.0",
+   "operation_currency": "RUB"
+  },
+  "payment": {
+   "payment_date": "19.11.2021",
+   "payment_sum": "200.0",
+   "payment_currency": "RUB"
+  },
+  "card_number": "nan",
+  "status": "OK",
+  "category_name": "Пополнения",
+  "category_core": "nan",
+  "description": "Тинькофф Мобайл +7 995 555-55-55",
+  "cashback": "nan",
+  "bonus": "0",
+  "round": "0",
+  "operation_sum_round": "200.0"
+ },
+ {
+  "operation": {
+   "operation_date": "14.03.2021 09:49:03",
+   "operation_sum": "-150.0",
+   "operation_currency": "RUB"
+  },
+  "payment": {
+   "payment_date": "14.03.2021",
+   "payment_sum": "-150.0",
+   "payment_currency": "RUB"
+  },
+  "card_number": "nan",
+  "status": "OK",
+  "category_name": "Мобильная связь",
+  "category_core": "nan",
+  "description": "МТС Mobile +7 981 333-44-55",
+  "cashback": "nan",
+  "bonus": "0",
+  "round": "0",
+  "operation_sum_round": "150.0"
+ },
+ {
+  "operation": {
+   "operation_date": "07.03.2021 12:00:06",
+   "operation_sum": "-50.0",
+   "operation_currency": "RUB"
+  },
+  "payment": {
+   "payment_date": "07.03.2021",
+   "payment_sum": "-50.0",
+   "payment_currency": "RUB"
+  },
+  "card_number": "nan",
+  "status": "OK",
+  "category_name": "Мобильная связь",
+  "category_core": "nan",
+  "description": "МТС Mobile +7 981 333-33-33",
+  "cashback": "nan",
+  "bonus": "0",
+  "round": "0",
+  "operation_sum_round": "50.0"
+ },
+ {
+  "operation": {
+   "operation_date": "19.02.2021 19:37:03",
+   "operation_sum": "-20.0",
+   "operation_currency": "RUB"
+  },
+  "payment": {
+   "payment_date": "19.02.2021",
+   "payment_sum": "-20.0",
+   "payment_currency": "RUB"
+  },
+  "card_number": "nan",
+  "status": "OK",
+  "category_name": "Мобильная связь",
+  "category_core": "nan",
+  "description": "МегаФон +7 921 333-33-33",
+  "cashback": "nan",
+  "bonus": "0",
+  "round": "0",
+  "operation_sum_round": "20.0"
+ },
+ {
+  "operation": {
+   "operation_date": "28.12.2020 10:01:58",
+   "operation_sum": "-100.0",
+   "operation_currency": "RUB"
+  },
+  "payment": {
+   "payment_date": "28.12.2020",
+   "payment_sum": "-100.0",
+   "payment_currency": "RUB"
+  },
+  "card_number": "nan",
+  "status": "OK",
+  "category_name": "Мобильная связь",
+  "category_core": "nan",
+  "description": "МТС Mobile +7 921 111-22-33",
+  "cashback": "nan",
+  "bonus": "0",
+  "round": "0",
+  "operation_sum_round": "100.0"
+ },
+ {
+  "operation": {
+   "operation_date": "03.12.2020 23:32:21",
+   "operation_sum": "-10.0",
+   "operation_currency": "RUB"
+  },
+  "payment": {
+   "payment_date": "04.12.2020",
+   "payment_sum": "-10.0",
+   "payment_currency": "RUB"
+  },
+  "card_number": "nan",
+  "status": "OK",
+  "category_name": "Мобильная связь",
+  "category_core": "nan",
+  "description": "МТС +7 981 666-66-66",
+  "cashback": "nan",
+  "bonus": "0",
+  "round": "0",
+  "operation_sum_round": "10.0"
+ },
+ {
+  "operation": {
+   "operation_date": "29.11.2020 09:29:33",
+   "operation_sum": "-300.0",
+   "operation_currency": "RUB"
+  },
+  "payment": {
+   "payment_date": "29.11.2020",
+   "payment_sum": "-300.0",
+   "payment_currency": "RUB"
+  },
+  "card_number": "nan",
+  "status": "OK",
+  "category_name": "Мобильная связь",
+  "category_core": "nan",
+  "description": "МТС Mobile +7 921 111-22-33",
+  "cashback": "nan",
+  "bonus": "0",
+  "round": "0",
+  "operation_sum_round": "300.0"
+ },
+ {
+  "operation": {
+   "operation_date": "25.11.2020 18:11:15",
+   "operation_sum": "-200.0",
+   "operation_currency": "RUB"
+  },
+  "payment": {
+   "payment_date": "25.11.2020",
+   "payment_sum": "-200.0",
+   "payment_currency": "RUB"
+  },
+  "card_number": "nan",
+  "status": "OK",
+  "category_name": "Мобильная связь",
+  "category_core": "nan",
+  "description": "МТС Mobile +7 981 888-88-88",
+  "cashback": "nan",
+  "bonus": "0",
+  "round": "0",
+  "operation_sum_round": "200.0"
+ },
+ {
+  "operation": {
+   "operation_date": "10.11.2020 23:31:41",
+   "operation_sum": "-100.0",
+   "operation_currency": "RUB"
+  },
+  "payment": {
+   "payment_date": "11.11.2020",
+   "payment_sum": "-100.0",
+   "payment_currency": "RUB"
+  },
+  "card_number": "nan",
+  "status": "OK",
+  "category_name": "Мобильная связь",
+  "category_core": "nan",
+  "description": "МТС +7 981 976-14-20",
+  "cashback": "nan",
+  "bonus": "0",
+  "round": "0",
+  "operation_sum_round": "100.0"
+ },
+ {
+  "operation": {
+   "operation_date": "05.11.2020 19:19:14",
+   "operation_sum": "-10.0",
+   "operation_currency": "RUB"
+  },
+  "payment": {
+   "payment_date": "05.11.2020",
+   "payment_sum": "-10.0",
+   "payment_currency": "RUB"
+  },
+  "card_number": "nan",
+  "status": "OK",
+  "category_name": "Мобильная связь",
+  "category_core": "nan",
+  "description": "МТС +7 981 976-14-20",
+  "cashback": "nan",
+  "bonus": "0",
+  "round": "0",
+  "operation_sum_round": "10.0"
+ },
+ {
+  "operation": {
+   "operation_date": "04.11.2020 23:05:37",
+   "operation_sum": "-50.0",
+   "operation_currency": "RUB"
+  },
+  "payment": {
+   "payment_date": "05.11.2020",
+   "payment_sum": "-50.0",
+   "payment_currency": "RUB"
+  },
+  "card_number": "nan",
+  "status": "OK",
+  "category_name": "Мобильная связь",
+  "category_core": "nan",
+  "description": "МТС +7 981 976-14-20",
+  "cashback": "nan",
+  "bonus": "0",
+  "round": "0",
+  "operation_sum_round": "50.0"
+ },
+ {
+  "operation": {
+   "operation_date": "28.10.2020 12:35:11",
+   "operation_sum": "-100.0",
+   "operation_currency": "RUB"
+  },
+  "payment": {
+   "payment_date": "28.10.2020",
+   "payment_sum": "-100.0",
+   "payment_currency": "RUB"
+  },
+  "card_number": "nan",
+  "status": "OK",
+  "category_name": "Мобильная связь",
+  "category_core": "nan",
+  "description": "Я МТС +7 921 111-22-33",
+  "cashback": "nan",
+  "bonus": "1",
+  "round": "0",
+  "operation_sum_round": "100.0"
+ },
+ {
+  "operation": {
+   "operation_date": "22.07.2020 10:19:29",
+   "operation_sum": "-100.0",
+   "operation_currency": "RUB"
+  },
+  "payment": {
+   "payment_date": "22.07.2020",
+   "payment_sum": "-100.0",
+   "payment_currency": "RUB"
+  },
+  "card_number": "nan",
+  "status": "OK",
+  "category_name": "Мобильная связь",
+  "category_core": "nan",
+  "description": "МТС Mobile +7 985 111-11-11",
+  "cashback": "nan",
+  "bonus": "0",
+  "round": "0",
+  "operation_sum_round": "100.0"
+ },
+ {
+  "operation": {
+   "operation_date": "18.07.2020 21:05:23",
+   "operation_sum": "-50.0",
+   "operation_currency": "RUB"
+  },
+  "payment": {
+   "payment_date": "19.07.2020",
+   "payment_sum": "-50.0",
+   "payment_currency": "RUB"
+  },
+  "card_number": "nan",
+  "status": "OK",
+  "category_name": "Мобильная связь",
+  "category_core": "nan",
+  "description": "МТС Mobile +7 921 999-99-99",
+  "cashback": "nan",
+  "bonus": "0",
+  "round": "0",
+  "operation_sum_round": "50.0"
+ },
+ {
+  "operation": {
+   "operation_date": "18.03.2020 17:28:04",
+   "operation_sum": "-400.0",
+   "operation_currency": "RUB"
+  },
+  "payment": {
+   "payment_date": "18.03.2020",
+   "payment_sum": "-400.0",
+   "payment_currency": "RUB"
+  },
+  "card_number": "nan",
+  "status": "OK",
+  "category_name": "Мобильная связь",
+  "category_core": "nan",
+  "description": "МТС +7 911 198-78-58",
+  "cashback": "nan",
+  "bonus": "0",
+  "round": "0",
+  "operation_sum_round": "400.0"
+ },
+ {
+  "operation": {
+   "operation_date": "05.11.2019 09:40:44",
+   "operation_sum": "-50.0",
+   "operation_currency": "RUB"
+  },
+  "payment": {
+   "payment_date": "05.11.2019",
+   "payment_sum": "-50.0",
+   "payment_currency": "RUB"
+  },
+  "card_number": "nan",
+  "status": "OK",
+  "category_name": "Мобильная связь",
+  "category_core": "nan",
+  "description": "МТС +7 981 555-55-55",
+  "cashback": "nan",
+  "bonus": "0",
+  "round": "0",
+  "operation_sum_round": "50.0"
+ },
+ {
+  "operation": {
+   "operation_date": "05.11.2019 09:38:52",
+   "operation_sum": "-500.0",
+   "operation_currency": "RUB"
+  },
+  "payment": {
+   "payment_date": "05.11.2019",
+   "payment_sum": "-500.0",
+   "payment_currency": "RUB"
+  },
+  "card_number": "nan",
+  "status": "OK",
+  "category_name": "Мобильная связь",
+  "category_core": "nan",
+  "description": "МТС +7 981 976-14-20",
+  "cashback": "nan",
+  "bonus": "0",
+  "round": "0",
+  "operation_sum_round": "500.0"
+ },
+ {
+  "operation": {
+   "operation_date": "31.01.2019 13:34:15",
+   "operation_sum": "-35.0",
+   "operation_currency": "RUB"
+  },
+  "payment": {
+   "payment_date": "31.01.2019",
+   "payment_sum": "-35.0",
+   "payment_currency": "RUB"
+  },
+  "card_number": "nan",
+  "status": "OK",
+  "category_name": "Мобильная связь",
+  "category_core": "nan",
+  "description": "Teletie Бизнес +7 966 000-00-00",
+  "cashback": "nan",
+  "bonus": "0",
+  "round": "0",
+  "operation_sum_round": "35.0"
+ },
+ {
+  "operation": {
+   "operation_date": "18.11.2018 14:46:44",
+   "operation_sum": "-200.0",
+   "operation_currency": "RUB"
+  },
+  "payment": {
+   "payment_date": "18.11.2018",
+   "payment_sum": "-200.0",
+   "payment_currency": "RUB"
+  },
+  "card_number": "nan",
+  "status": "OK",
+  "category_name": "Мобильная связь",
+  "category_core": "nan",
+  "description": "МТС +7 911 000-09-09",
+  "cashback": "nan",
+  "bonus": "2",
+  "round": "0",
+  "operation_sum_round": "200.0"
+ },
+ {
+  "operation": {
+   "operation_date": "14.11.2018 20:43:00",
+   "operation_sum": "-150.0",
+   "operation_currency": "RUB"
+  },
+  "payment": {
+   "payment_date": "14.11.2018",
+   "payment_sum": "-150.0",
+   "payment_currency": "RUB"
+  },
+  "card_number": "nan",
+  "status": "OK",
+  "category_name": "Мобильная связь",
+  "category_core": "nan",
+  "description": "МТС +7 911 882-65-08",
+  "cashback": "nan",
+  "bonus": "1",
+  "round": "0",
+  "operation_sum_round": "150.0"
+ },
+ {
+  "operation": {
+   "operation_date": "18.10.2018 17:01:08",
+   "operation_sum": "-40.0",
+   "operation_currency": "RUB"
+  },
+  "payment": {
+   "payment_date": "18.10.2018",
+   "payment_sum": "-40.0",
+   "payment_currency": "RUB"
+  },
+  "card_number": "nan",
+  "status": "OK",
+  "category_name": "Мобильная связь",
+  "category_core": "nan",
+  "description": "Билайн +7 962 717-08-52",
+  "cashback": "nan",
+  "bonus": "0",
+  "round": "0",
+  "operation_sum_round": "40.0"
+ },
+ {
+  "operation": {
+   "operation_date": "18.10.2018 17:00:25",
+   "operation_sum": "-40.0",
+   "operation_currency": "RUB"
+  },
+  "payment": {
+   "payment_date": "18.10.2018",
+   "payment_sum": "-40.0",
+   "payment_currency": "RUB"
+  },
+  "card_number": "nan",
+  "status": "OK",
+  "category_name": "Мобильная связь",
+  "category_core": "nan",
+  "description": "Билайн +7 962 717-08-52",
+  "cashback": "nan",
+  "bonus": "0",
+  "round": "0",
+  "operation_sum_round": "40.0"
+ },
+ {
+  "operation": {
+   "operation_date": "03.07.2018 21:30:39",
+   "operation_sum": "-150.0",
+   "operation_currency": "RUB"
+  },
+  "payment": {
+   "payment_date": "03.07.2018",
+   "payment_sum": "-150.0",
+   "payment_currency": "RUB"
+  },
+  "card_number": "nan",
+  "status": "OK",
+  "category_name": "Мобильная связь",
+  "category_core": "nan",
+  "description": "МТС +7 981 127-94-00",
+  "cashback": "nan",
+  "bonus": "1",
+  "round": "0",
+  "operation_sum_round": "150.0"
+ },
+ {
+  "operation": {
+   "operation_date": "12.04.2018 11:03:57",
+   "operation_sum": "-300.0",
+   "operation_currency": "RUB"
+  },
+  "payment": {
+   "payment_date": "12.04.2018",
+   "payment_sum": "-300.0",
+   "payment_currency": "RUB"
+  },
+  "card_number": "nan",
+  "status": "OK",
+  "category_name": "Мобильная связь",
+  "category_core": "nan",
+  "description": "МТС +7 911 695-42-03",
+  "cashback": "nan",
+  "bonus": "3",
+  "round": "0",
+  "operation_sum_round": "300.0"
+ }
+]

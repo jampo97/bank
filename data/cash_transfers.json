@@ -1,0 +1,2438 @@
+[
+ {
+  "operation": {
+   "operation_date": "31.12.2021 00:12:53",
+   "operation_sum": "-800.0",
+   "operation_currency": "RUB"
+  },
+  "payment": {
+   "payment_date": "31.12.2021",
+   "payment_sum": "-800.0",
+   "payment_currency": "RUB"
+  },
+  "card_number": "nan",
+  "status": "OK",
+  "category_name": "Переводы",
+  "category_core": "nan",
+  "description": "Константин Л.",
+  "cashback": "nan",
+  "bonus": "0",
+  "round": "0",
+  "operation_sum_round": "800.0"
+ },
+ {
+  "operation": {
+   "operation_date": "30.12.2021 22:22:03",
+   "operation_sum": "-20000.0",
+   "operation_currency": "RUB"
+  },
+  "payment": {
+   "payment_date": "31.12.2021",
+   "payment_sum": "-20000.0",
+   "payment_currency": "RUB"
+  },
+  "card_number": "nan",
+  "status": "OK",
+  "category_name": "Переводы",
+  "category_core": "nan",
+  "description": "Константин Л.",
+  "cashback": "nan",
+  "bonus": "0",
+  "round": "0",
+  "operation_sum_round": "20000.0"
+ },
+ {
+  "operation": {
+   "operation_date": "23.12.2021 21:01:32",
+   "operation_sum": "-2000.0",
+   "operation_currency": "RUB"
+  },
+  "payment": {
+   "payment_date": "23.12.2021",
+   "payment_sum": "-2000.0",
+   "payment_currency": "RUB"
+  },
+  "card_number": "nan",
+  "status": "OK",
+  "category_name": "Переводы",
+  "category_core": "nan",
+  "description": "Дмитрий Ш.",
+  "cashback": "nan",
+  "bonus": "0",
+  "round": "0",
+  "operation_sum_round": "2000.0"
+ },
+ {
+  "operation": {
+   "operation_date": "23.12.2021 16:14:59",
+   "operation_sum": "-10000.0",
+   "operation_currency": "RUB"
+  },
+  "payment": {
+   "payment_date": "23.12.2021",
+   "payment_sum": "-10000.0",
+   "payment_currency": "RUB"
+  },
+  "card_number": "nan",
+  "status": "OK",
+  "category_name": "Переводы",
+  "category_core": "nan",
+  "description": "Светлана Т.",
+  "cashback": "nan",
+  "bonus": "0",
+  "round": "0",
+  "operation_sum_round": "10000.0"
+ },
+ {
+  "operation": {
+   "operation_date": "19.12.2021 18:38:09",
+   "operation_sum": "-186.0",
+   "operation_currency": "RUB"
+  },
+  "payment": {
+   "payment_date": "19.12.2021",
+   "payment_sum": "-186.0",
+   "payment_currency": "RUB"
+  },
+  "card_number": "nan",
+  "status": "OK",
+  "category_name": "Переводы",
+  "category_core": "nan",
+  "description": "Андрей Х.",
+  "cashback": "nan",
+  "bonus": "0",
+  "round": "0",
+  "operation_sum_round": "186.0"
+ },
+ {
+  "operation": {
+   "operation_date": "18.12.2021 17:21:34",
+   "operation_sum": "-200.0",
+   "operation_currency": "RUB"
+  },
+  "payment": {
+   "payment_date": "18.12.2021",
+   "payment_sum": "-200.0",
+   "payment_currency": "RUB"
+  },
+  "card_number": "nan",
+  "status": "OK",
+  "category_name": "Переводы",
+  "category_core": "nan",
+  "description": "Андрей Х.",
+  "cashback": "nan",
+  "bonus": "0",
+  "round": "0",
+  "operation_sum_round": "200.0"
+ },
+ {
+  "operation": {
+   "operation_date": "16.12.2021 15:30:16",
+   "operation_sum": "-500.0",
+   "operation_currency": "RUB"
+  },
+  "payment": {
+   "payment_date": "16.12.2021",
+   "payment_sum": "-500.0",
+   "payment_currency": "RUB"
+  },
+  "card_number": "nan",
+  "status": "OK",
+  "category_name": "Переводы",
+  "category_core": "nan",
+  "description": "Дмитрий Р.",
+  "cashback": "nan",
+  "bonus": "0",
+  "round": "0",
+  "operation_sum_round": "500.0"
+ },
+ {
+  "operation": {
+   "operation_date": "14.12.2021 11:04:32",
+   "operation_sum": "-5000.0",
+   "operation_currency": "RUB"
+  },
+  "payment": {
+   "payment_date": "14.12.2021",
+   "payment_sum": "-5000.0",
+   "payment_currency": "RUB"
+  },
+  "card_number": "nan",
+  "status": "OK",
+  "category_name": "Переводы",
+  "category_core": "nan",
+  "description": "Светлана Т.",
+  "cashback": "nan",
+  "bonus": "0",
+  "round": "0",
+  "operation_sum_round": "5000.0"
+ },
+ {
+  "operation": {
+   "operation_date": "13.11.2021 18:12:17",
+   "operation_sum": "-2000.0",
+   "operation_currency": "RUB"
+  },
+  "payment": {
+   "payment_date": "13.11.2021",
+   "payment_sum": "-2000.0",
+   "payment_currency": "RUB"
+  },
+  "card_number": "nan",
+  "status": "OK",
+  "category_name": "Переводы",
+  "category_core": "nan",
+  "description": "Дмитрий Ш.",
+  "cashback": "nan",
+  "bonus": "0",
+  "round": "0",
+  "operation_sum_round": "2000.0"
+ },
+ {
+  "operation": {
+   "operation_date": "16.10.2021 15:16:16",
+   "operation_sum": "-50.0",
+   "operation_currency": "RUB"
+  },
+  "payment": {
+   "payment_date": "16.10.2021",
+   "payment_sum": "-50.0",
+   "payment_currency": "RUB"
+  },
+  "card_number": "nan",
+  "status": "OK",
+  "category_name": "Переводы",
+  "category_core": "nan",
+  "description": "Азер Г.",
+  "cashback": "nan",
+  "bonus": "0",
+  "round": "0",
+  "operation_sum_round": "50.0"
+ },
+ {
+  "operation": {
+   "operation_date": "08.10.2021 11:53:58",
+   "operation_sum": "-500.0",
+   "operation_currency": "RUB"
+  },
+  "payment": {
+   "payment_date": "08.10.2021",
+   "payment_sum": "-500.0",
+   "payment_currency": "RUB"
+  },
+  "card_number": "nan",
+  "status": "OK",
+  "category_name": "Переводы",
+  "category_core": "nan",
+  "description": "Роза Х.",
+  "cashback": "nan",
+  "bonus": "0",
+  "round": "0",
+  "operation_sum_round": "500.0"
+ },
+ {
+  "operation": {
+   "operation_date": "29.09.2021 09:10:13",
+   "operation_sum": "-1000.0",
+   "operation_currency": "RUB"
+  },
+  "payment": {
+   "payment_date": "29.09.2021",
+   "payment_sum": "-1000.0",
+   "payment_currency": "RUB"
+  },
+  "card_number": "nan",
+  "status": "OK",
+  "category_name": "Переводы",
+  "category_core": "nan",
+  "description": "Олеся М.",
+  "cashback": "nan",
+  "bonus": "0",
+  "round": "0",
+  "operation_sum_round": "1000.0"
+ },
+ {
+  "operation": {
+   "operation_date": "24.08.2021 06:24:21",
+   "operation_sum": "-600.0",
+   "operation_currency": "RUB"
+  },
+  "payment": {
+   "payment_date": "24.08.2021",
+   "payment_sum": "-600.0",
+   "payment_currency": "RUB"
+  },
+  "card_number": "nan",
+  "status": "OK",
+  "category_name": "Переводы",
+  "category_core": "nan",
+  "description": "Дмитрий Л.",
+  "cashback": "nan",
+  "bonus": "0",
+  "round": "0",
+  "operation_sum_round": "600.0"
+ },
+ {
+  "operation": {
+   "operation_date": "23.08.2021 16:30:19",
+   "operation_sum": "-20.0",
+   "operation_currency": "RUB"
+  },
+  "payment": {
+   "payment_date": "23.08.2021",
+   "payment_sum": "-20.0",
+   "payment_currency": "RUB"
+  },
+  "card_number": "nan",
+  "status": "OK",
+  "category_name": "Переводы",
+  "category_core": "nan",
+  "description": "Ольга Л.",
+  "cashback": "nan",
+  "bonus": "0",
+  "round": "0",
+  "operation_sum_round": "20.0"
+ },
+ {
+  "operation": {
+   "operation_date": "17.08.2021 01:29:19",
+   "operation_sum": "-500.0",
+   "operation_currency": "RUB"
+  },
+  "payment": {
+   "payment_date": "17.08.2021",
+   "payment_sum": "-500.0",
+   "payment_currency": "RUB"
+  },
+  "card_number": "nan",
+  "status": "OK",
+  "category_name": "Переводы",
+  "category_core": "nan",
+  "description": "Дмитрий Р.",
+  "cashback": "nan",
+  "bonus": "0",
+  "round": "0",
+  "operation_sum_round": "500.0"
+ },
+ {
+  "operation": {
+   "operation_date": "04.08.2021 10:57:46",
+   "operation_sum": "-500.0",
+   "operation_currency": "RUB"
+  },
+  "payment": {
+   "payment_date": "04.08.2021",
+   "payment_sum": "-500.0",
+   "payment_currency": "RUB"
+  },
+  "card_number": "nan",
+  "status": "OK",
+  "category_name": "Переводы",
+  "category_core": "nan",
+  "description": "Дмитрий Р.",
+  "cashback": "nan",
+  "bonus": "0",
+  "round": "0",
+  "operation_sum_round": "500.0"
+ },
+ {
+  "operation": {
+   "operation_date": "14.07.2021 10:47:41",
+   "operation_sum": "-1000.0",
+   "operation_currency": "RUB"
+  },
+  "payment": {
+   "payment_date": "14.07.2021",
+   "payment_sum": "-1000.0",
+   "payment_currency": "RUB"
+  },
+  "card_number": "nan",
+  "status": "OK",
+  "category_name": "Переводы",
+  "category_core": "nan",
+  "description": "Сергей А.",
+  "cashback": "nan",
+  "bonus": "0",
+  "round": "0",
+  "operation_sum_round": "1000.0"
+ },
+ {
+  "operation": {
+   "operation_date": "04.07.2021 15:38:34",
+   "operation_sum": "-350.0",
+   "operation_currency": "RUB"
+  },
+  "payment": {
+   "payment_date": "04.07.2021",
+   "payment_sum": "-350.0",
+   "payment_currency": "RUB"
+  },
+  "card_number": "nan",
+  "status": "OK",
+  "category_name": "Переводы",
+  "category_core": "nan",
+  "description": "Навид Б.",
+  "cashback": "nan",
+  "bonus": "0",
+  "round": "0",
+  "operation_sum_round": "350.0"
+ },
+ {
+  "operation": {
+   "operation_date": "03.06.2021 19:24:12",
+   "operation_sum": "-165.0",
+   "operation_currency": "RUB"
+  },
+  "payment": {
+   "payment_date": "03.06.2021",
+   "payment_sum": "-165.0",
+   "payment_currency": "RUB"
+  },
+  "card_number": "nan",
+  "status": "OK",
+  "category_name": "Переводы",
+  "category_core": "nan",
+  "description": "Вероника Э.",
+  "cashback": "nan",
+  "bonus": "0",
+  "round": "0",
+  "operation_sum_round": "165.0"
+ },
+ {
+  "operation": {
+   "operation_date": "02.06.2021 16:26:52",
+   "operation_sum": "-270.0",
+   "operation_currency": "RUB"
+  },
+  "payment": {
+   "payment_date": "02.06.2021",
+   "payment_sum": "-270.0",
+   "payment_currency": "RUB"
+  },
+  "card_number": "nan",
+  "status": "OK",
+  "category_name": "Переводы",
+  "category_core": "nan",
+  "description": "Вероника Э.",
+  "cashback": "nan",
+  "bonus": "0",
+  "round": "0",
+  "operation_sum_round": "270.0"
+ },
+ {
+  "operation": {
+   "operation_date": "16.05.2021 16:02:01",
+   "operation_sum": "-400.0",
+   "operation_currency": "RUB"
+  },
+  "payment": {
+   "payment_date": "16.05.2021",
+   "payment_sum": "-400.0",
+   "payment_currency": "RUB"
+  },
+  "card_number": "nan",
+  "status": "OK",
+  "category_name": "Переводы",
+  "category_core": "nan",
+  "description": "Людмила Щ.",
+  "cashback": "nan",
+  "bonus": "0",
+  "round": "0",
+  "operation_sum_round": "400.0"
+ },
+ {
+  "operation": {
+   "operation_date": "16.05.2021 10:29:04",
+   "operation_sum": "-50.0",
+   "operation_currency": "RUB"
+  },
+  "payment": {
+   "payment_date": "16.05.2021",
+   "payment_sum": "-50.0",
+   "payment_currency": "RUB"
+  },
+  "card_number": "nan",
+  "status": "OK",
+  "category_name": "Переводы",
+  "category_core": "nan",
+  "description": "Игорь С.",
+  "cashback": "nan",
+  "bonus": "0",
+  "round": "0",
+  "operation_sum_round": "50.0"
+ },
+ {
+  "operation": {
+   "operation_date": "11.05.2021 11:01:38",
+   "operation_sum": "-105.0",
+   "operation_currency": "RUB"
+  },
+  "payment": {
+   "payment_date": "11.05.2021",
+   "payment_sum": "-105.0",
+   "payment_currency": "RUB"
+  },
+  "card_number": "nan",
+  "status": "OK",
+  "category_name": "Переводы",
+  "category_core": "nan",
+  "description": "Ольга И.",
+  "cashback": "nan",
+  "bonus": "0",
+  "round": "0",
+  "operation_sum_round": "105.0"
+ },
+ {
+  "operation": {
+   "operation_date": "09.04.2021 22:56:32",
+   "operation_sum": "-50.0",
+   "operation_currency": "RUB"
+  },
+  "payment": {
+   "payment_date": "10.04.2021",
+   "payment_sum": "-50.0",
+   "payment_currency": "RUB"
+  },
+  "card_number": "nan",
+  "status": "OK",
+  "category_name": "Переводы",
+  "category_core": "nan",
+  "description": "Шахрух Д.",
+  "cashback": "nan",
+  "bonus": "0",
+  "round": "0",
+  "operation_sum_round": "50.0"
+ },
+ {
+  "operation": {
+   "operation_date": "28.03.2021 15:16:03",
+   "operation_sum": "-50.0",
+   "operation_currency": "RUB"
+  },
+  "payment": {
+   "payment_date": "28.03.2021",
+   "payment_sum": "-50.0",
+   "payment_currency": "RUB"
+  },
+  "card_number": "nan",
+  "status": "OK",
+  "category_name": "Переводы",
+  "category_core": "nan",
+  "description": "Сергей П.",
+  "cashback": "nan",
+  "bonus": "0",
+  "round": "0",
+  "operation_sum_round": "50.0"
+ },
+ {
+  "operation": {
+   "operation_date": "14.03.2021 20:53:10",
+   "operation_sum": "-23080.0",
+   "operation_currency": "RUB"
+  },
+  "payment": {
+   "payment_date": "14.03.2021",
+   "payment_sum": "-23080.0",
+   "payment_currency": "RUB"
+  },
+  "card_number": "nan",
+  "status": "OK",
+  "category_name": "Переводы",
+  "category_core": "nan",
+  "description": "Сергей З.",
+  "cashback": "nan",
+  "bonus": "0",
+  "round": "0",
+  "operation_sum_round": "23080.0"
+ },
+ {
+  "operation": {
+   "operation_date": "11.03.2021 22:46:51",
+   "operation_sum": "-5000.0",
+   "operation_currency": "RUB"
+  },
+  "payment": {
+   "payment_date": "12.03.2021",
+   "payment_sum": "-5000.0",
+   "payment_currency": "RUB"
+  },
+  "card_number": "nan",
+  "status": "OK",
+  "category_name": "Переводы",
+  "category_core": "nan",
+  "description": "Иван С.",
+  "cashback": "nan",
+  "bonus": "0",
+  "round": "0",
+  "operation_sum_round": "5000.0"
+ },
+ {
+  "operation": {
+   "operation_date": "08.03.2021 13:00:48",
+   "operation_sum": "-500.0",
+   "operation_currency": "RUB"
+  },
+  "payment": {
+   "payment_date": "08.03.2021",
+   "payment_sum": "-500.0",
+   "payment_currency": "RUB"
+  },
+  "card_number": "nan",
+  "status": "OK",
+  "category_name": "Переводы",
+  "category_core": "nan",
+  "description": "Егана А.",
+  "cashback": "nan",
+  "bonus": "0",
+  "round": "0",
+  "operation_sum_round": "500.0"
+ },
+ {
+  "operation": {
+   "operation_date": "26.02.2021 21:25:50",
+   "operation_sum": "-1000.0",
+   "operation_currency": "RUB"
+  },
+  "payment": {
+   "payment_date": "27.02.2021",
+   "payment_sum": "-1000.0",
+   "payment_currency": "RUB"
+  },
+  "card_number": "nan",
+  "status": "OK",
+  "category_name": "Переводы",
+  "category_core": "nan",
+  "description": "Иван С.",
+  "cashback": "nan",
+  "bonus": "0",
+  "round": "0",
+  "operation_sum_round": "1000.0"
+ },
+ {
+  "operation": {
+   "operation_date": "25.02.2021 10:19:37",
+   "operation_sum": "-30000.0",
+   "operation_currency": "RUB"
+  },
+  "payment": {
+   "payment_date": "25.02.2021",
+   "payment_sum": "-30000.0",
+   "payment_currency": "RUB"
+  },
+  "card_number": "nan",
+  "status": "OK",
+  "category_name": "Переводы",
+  "category_core": "nan",
+  "description": "Николай Н.",
+  "cashback": "nan",
+  "bonus": "0",
+  "round": "0",
+  "operation_sum_round": "30000.0"
+ },
+ {
+  "operation": {
+   "operation_date": "10.02.2021 18:19:53",
+   "operation_sum": "-85000.0",
+   "operation_currency": "RUB"
+  },
+  "payment": {
+   "payment_date": "10.02.2021",
+   "payment_sum": "-85000.0",
+   "payment_currency": "RUB"
+  },
+  "card_number": "nan",
+  "status": "OK",
+  "category_name": "Переводы",
+  "category_core": "nan",
+  "description": "Николай Н.",
+  "cashback": "nan",
+  "bonus": "0",
+  "round": "0",
+  "operation_sum_round": "85000.0"
+ },
+ {
+  "operation": {
+   "operation_date": "07.01.2021 16:49:20",
+   "operation_sum": "-800.0",
+   "operation_currency": "RUB"
+  },
+  "payment": {
+   "payment_date": "07.01.2021",
+   "payment_sum": "-800.0",
+   "payment_currency": "RUB"
+  },
+  "card_number": "nan",
+  "status": "OK",
+  "category_name": "Переводы",
+  "category_core": "nan",
+  "description": "Константин Л.",
+  "cashback": "nan",
+  "bonus": "0",
+  "round": "0",
+  "operation_sum_round": "800.0"
+ },
+ {
+  "operation": {
+   "operation_date": "28.11.2020 00:14:31",
+   "operation_sum": "-23000.0",
+   "operation_currency": "RUB"
+  },
+  "payment": {
+   "payment_date": "28.11.2020",
+   "payment_sum": "-23000.0",
+   "payment_currency": "RUB"
+  },
+  "card_number": "nan",
+  "status": "OK",
+  "category_name": "Переводы",
+  "category_core": "nan",
+  "description": "Николай Н.",
+  "cashback": "nan",
+  "bonus": "0",
+  "round": "0",
+  "operation_sum_round": "23000.0"
+ },
+ {
+  "operation": {
+   "operation_date": "27.11.2020 21:00:30",
+   "operation_sum": "-850.0",
+   "operation_currency": "RUB"
+  },
+  "payment": {
+   "payment_date": "27.11.2020",
+   "payment_sum": "-850.0",
+   "payment_currency": "RUB"
+  },
+  "card_number": "nan",
+  "status": "OK",
+  "category_name": "Переводы",
+  "category_core": "nan",
+  "description": "Людмила Щ.",
+  "cashback": "nan",
+  "bonus": "0",
+  "round": "0",
+  "operation_sum_round": "850.0"
+ },
+ {
+  "operation": {
+   "operation_date": "22.10.2020 14:56:45",
+   "operation_sum": "-150.0",
+   "operation_currency": "RUB"
+  },
+  "payment": {
+   "payment_date": "22.10.2020",
+   "payment_sum": "-150.0",
+   "payment_currency": "RUB"
+  },
+  "card_number": "nan",
+  "status": "OK",
+  "category_name": "Переводы",
+  "category_core": "nan",
+  "description": "Людмила Щ.",
+  "cashback": "nan",
+  "bonus": "0",
+  "round": "0",
+  "operation_sum_round": "150.0"
+ },
+ {
+  "operation": {
+   "operation_date": "20.10.2020 18:15:34",
+   "operation_sum": "-30000.0",
+   "operation_currency": "RUB"
+  },
+  "payment": {
+   "payment_date": "20.10.2020",
+   "payment_sum": "-30000.0",
+   "payment_currency": "RUB"
+  },
+  "card_number": "nan",
+  "status": "OK",
+  "category_name": "Переводы",
+  "category_core": "nan",
+  "description": "Сергей З.",
+  "cashback": "nan",
+  "bonus": "0",
+  "round": "0",
+  "operation_sum_round": "30000.0"
+ },
+ {
+  "operation": {
+   "operation_date": "17.10.2020 20:59:35",
+   "operation_sum": "-10000.0",
+   "operation_currency": "RUB"
+  },
+  "payment": {
+   "payment_date": "17.10.2020",
+   "payment_sum": "-10000.0",
+   "payment_currency": "RUB"
+  },
+  "card_number": "nan",
+  "status": "OK",
+  "category_name": "Переводы",
+  "category_core": "nan",
+  "description": "Николай Н.",
+  "cashback": "nan",
+  "bonus": "0",
+  "round": "0",
+  "operation_sum_round": "10000.0"
+ },
+ {
+  "operation": {
+   "operation_date": "14.10.2020 14:29:19",
+   "operation_sum": "-1000.0",
+   "operation_currency": "RUB"
+  },
+  "payment": {
+   "payment_date": "14.10.2020",
+   "payment_sum": "-1000.0",
+   "payment_currency": "RUB"
+  },
+  "card_number": "nan",
+  "status": "OK",
+  "category_name": "Переводы",
+  "category_core": "nan",
+  "description": "Сергей З.",
+  "cashback": "nan",
+  "bonus": "0",
+  "round": "0",
+  "operation_sum_round": "1000.0"
+ },
+ {
+  "operation": {
+   "operation_date": "03.10.2020 15:04:23",
+   "operation_sum": "-5000.0",
+   "operation_currency": "RUB"
+  },
+  "payment": {
+   "payment_date": "03.10.2020",
+   "payment_sum": "-5000.0",
+   "payment_currency": "RUB"
+  },
+  "card_number": "nan",
+  "status": "OK",
+  "category_name": "Переводы",
+  "category_core": "nan",
+  "description": "Людмила Щ.",
+  "cashback": "nan",
+  "bonus": "0",
+  "round": "0",
+  "operation_sum_round": "5000.0"
+ },
+ {
+  "operation": {
+   "operation_date": "02.10.2020 21:40:45",
+   "operation_sum": "-1000.0",
+   "operation_currency": "RUB"
+  },
+  "payment": {
+   "payment_date": "03.10.2020",
+   "payment_sum": "-1000.0",
+   "payment_currency": "RUB"
+  },
+  "card_number": "nan",
+  "status": "OK",
+  "category_name": "Переводы",
+  "category_core": "nan",
+  "description": "Ксения К.",
+  "cashback": "nan",
+  "bonus": "0",
+  "round": "0",
+  "operation_sum_round": "1000.0"
+ },
+ {
+  "operation": {
+   "operation_date": "01.10.2020 09:56:08",
+   "operation_sum": "50000.0",
+   "operation_currency": "RUB"
+  },
+  "payment": {
+   "payment_date": "01.10.2020",
+   "payment_sum": "50000.0",
+   "payment_currency": "RUB"
+  },
+  "card_number": "*4556",
+  "status": "OK",
+  "category_name": "Переводы",
+  "category_core": "nan",
+  "description": "Игорь Б.",
+  "cashback": "nan",
+  "bonus": "0",
+  "round": "0",
+  "operation_sum_round": "50000.0"
+ },
+ {
+  "operation": {
+   "operation_date": "30.09.2020 11:53:24",
+   "operation_sum": "120000.0",
+   "operation_currency": "RUB"
+  },
+  "payment": {
+   "payment_date": "30.09.2020",
+   "payment_sum": "120000.0",
+   "payment_currency": "RUB"
+  },
+  "card_number": "*4556",
+  "status": "OK",
+  "category_name": "Переводы",
+  "category_core": "nan",
+  "description": "Игорь Б.",
+  "cashback": "nan",
+  "bonus": "0",
+  "round": "0",
+  "operation_sum_round": "120000.0"
+ },
+ {
+  "operation": {
+   "operation_date": "22.09.2020 14:30:10",
+   "operation_sum": "-12000.0",
+   "operation_currency": "RUB"
+  },
+  "payment": {
+   "payment_date": "22.09.2020",
+   "payment_sum": "-12000.0",
+   "payment_currency": "RUB"
+  },
+  "card_number": "nan",
+  "status": "OK",
+  "category_name": "Переводы",
+  "category_core": "nan",
+  "description": "Николай Н.",
+  "cashback": "nan",
+  "bonus": "0",
+  "round": "0",
+  "operation_sum_round": "12000.0"
+ },
+ {
+  "operation": {
+   "operation_date": "20.09.2020 14:03:11",
+   "operation_sum": "-10000.0",
+   "operation_currency": "RUB"
+  },
+  "payment": {
+   "payment_date": "20.09.2020",
+   "payment_sum": "-10000.0",
+   "payment_currency": "RUB"
+  },
+  "card_number": "nan",
+  "status": "OK",
+  "category_name": "Переводы",
+  "category_core": "nan",
+  "description": "Сергей З.",
+  "cashback": "nan",
+  "bonus": "0",
+  "round": "0",
+  "operation_sum_round": "10000.0"
+ },
+ {
+  "operation": {
+   "operation_date": "06.09.2020 10:30:00",
+   "operation_sum": "-88.0",
+   "operation_currency": "RUB"
+  },
+  "payment": {
+   "payment_date": "06.09.2020",
+   "payment_sum": "-88.0",
+   "payment_currency": "RUB"
+  },
+  "card_number": "nan",
+  "status": "OK",
+  "category_name": "Переводы",
+  "category_core": "nan",
+  "description": "Валерий А.",
+  "cashback": "nan",
+  "bonus": "0",
+  "round": "0",
+  "operation_sum_round": "88.0"
+ },
+ {
+  "operation": {
+   "operation_date": "05.09.2020 13:51:12",
+   "operation_sum": "-88.0",
+   "operation_currency": "RUB"
+  },
+  "payment": {
+   "payment_date": "05.09.2020",
+   "payment_sum": "-88.0",
+   "payment_currency": "RUB"
+  },
+  "card_number": "nan",
+  "status": "OK",
+  "category_name": "Переводы",
+  "category_core": "nan",
+  "description": "Валерий А.",
+  "cashback": "nan",
+  "bonus": "0",
+  "round": "0",
+  "operation_sum_round": "88.0"
+ },
+ {
+  "operation": {
+   "operation_date": "21.08.2020 11:05:00",
+   "operation_sum": "-10000.0",
+   "operation_currency": "RUB"
+  },
+  "payment": {
+   "payment_date": "21.08.2020",
+   "payment_sum": "-10000.0",
+   "payment_currency": "RUB"
+  },
+  "card_number": "nan",
+  "status": "OK",
+  "category_name": "Переводы",
+  "category_core": "nan",
+  "description": "Сергей З.",
+  "cashback": "nan",
+  "bonus": "0",
+  "round": "0",
+  "operation_sum_round": "10000.0"
+ },
+ {
+  "operation": {
+   "operation_date": "20.08.2020 14:41:14",
+   "operation_sum": "-10000.0",
+   "operation_currency": "RUB"
+  },
+  "payment": {
+   "payment_date": "20.08.2020",
+   "payment_sum": "-10000.0",
+   "payment_currency": "RUB"
+  },
+  "card_number": "nan",
+  "status": "OK",
+  "category_name": "Переводы",
+  "category_core": "nan",
+  "description": "Сергей Ф.",
+  "cashback": "nan",
+  "bonus": "0",
+  "round": "0",
+  "operation_sum_round": "10000.0"
+ },
+ {
+  "operation": {
+   "operation_date": "04.08.2020 21:28:51",
+   "operation_sum": "300.0",
+   "operation_currency": "RUB"
+  },
+  "payment": {
+   "payment_date": "05.08.2020",
+   "payment_sum": "300.0",
+   "payment_currency": "RUB"
+  },
+  "card_number": "*4556",
+  "status": "OK",
+  "category_name": "Переводы",
+  "category_core": "nan",
+  "description": "Вячеслав Ш.",
+  "cashback": "nan",
+  "bonus": "0",
+  "round": "0",
+  "operation_sum_round": "300.0"
+ },
+ {
+  "operation": {
+   "operation_date": "29.07.2020 17:41:38",
+   "operation_sum": "300.0",
+   "operation_currency": "RUB"
+  },
+  "payment": {
+   "payment_date": "29.07.2020",
+   "payment_sum": "300.0",
+   "payment_currency": "RUB"
+  },
+  "card_number": "*4556",
+  "status": "OK",
+  "category_name": "Переводы",
+  "category_core": "nan",
+  "description": "Артем П.",
+  "cashback": "nan",
+  "bonus": "0",
+  "round": "0",
+  "operation_sum_round": "300.0"
+ },
+ {
+  "operation": {
+   "operation_date": "22.07.2020 10:18:47",
+   "operation_sum": "-900.0",
+   "operation_currency": "RUB"
+  },
+  "payment": {
+   "payment_date": "22.07.2020",
+   "payment_sum": "-900.0",
+   "payment_currency": "RUB"
+  },
+  "card_number": "nan",
+  "status": "OK",
+  "category_name": "Переводы",
+  "category_core": "nan",
+  "description": "Иван С.",
+  "cashback": "nan",
+  "bonus": "0",
+  "round": "0",
+  "operation_sum_round": "900.0"
+ },
+ {
+  "operation": {
+   "operation_date": "14.07.2020 16:01:55",
+   "operation_sum": "300.0",
+   "operation_currency": "RUB"
+  },
+  "payment": {
+   "payment_date": "14.07.2020",
+   "payment_sum": "300.0",
+   "payment_currency": "RUB"
+  },
+  "card_number": "*4556",
+  "status": "OK",
+  "category_name": "Переводы",
+  "category_core": "nan",
+  "description": "Артем П.",
+  "cashback": "nan",
+  "bonus": "0",
+  "round": "0",
+  "operation_sum_round": "300.0"
+ },
+ {
+  "operation": {
+   "operation_date": "09.07.2020 19:35:32",
+   "operation_sum": "-2000.0",
+   "operation_currency": "RUB"
+  },
+  "payment": {
+   "payment_date": "09.07.2020",
+   "payment_sum": "-2000.0",
+   "payment_currency": "RUB"
+  },
+  "card_number": "nan",
+  "status": "OK",
+  "category_name": "Переводы",
+  "category_core": "nan",
+  "description": "Валерий Л.",
+  "cashback": "nan",
+  "bonus": "0",
+  "round": "0",
+  "operation_sum_round": "2000.0"
+ },
+ {
+  "operation": {
+   "operation_date": "07.07.2020 22:20:42",
+   "operation_sum": "-3360.0",
+   "operation_currency": "RUB"
+  },
+  "payment": {
+   "payment_date": "08.07.2020",
+   "payment_sum": "-3360.0",
+   "payment_currency": "RUB"
+  },
+  "card_number": "nan",
+  "status": "OK",
+  "category_name": "Переводы",
+  "category_core": "nan",
+  "description": "Николай Н.",
+  "cashback": "nan",
+  "bonus": "0",
+  "round": "0",
+  "operation_sum_round": "3360.0"
+ },
+ {
+  "operation": {
+   "operation_date": "05.07.2020 17:11:51",
+   "operation_sum": "300.0",
+   "operation_currency": "RUB"
+  },
+  "payment": {
+   "payment_date": "05.07.2020",
+   "payment_sum": "300.0",
+   "payment_currency": "RUB"
+  },
+  "card_number": "*4556",
+  "status": "OK",
+  "category_name": "Переводы",
+  "category_core": "nan",
+  "description": "Артем П.",
+  "cashback": "nan",
+  "bonus": "0",
+  "round": "0",
+  "operation_sum_round": "300.0"
+ },
+ {
+  "operation": {
+   "operation_date": "28.06.2020 12:10:03",
+   "operation_sum": "-194.0",
+   "operation_currency": "RUB"
+  },
+  "payment": {
+   "payment_date": "28.06.2020",
+   "payment_sum": "-194.0",
+   "payment_currency": "RUB"
+  },
+  "card_number": "nan",
+  "status": "OK",
+  "category_name": "Переводы",
+  "category_core": "nan",
+  "description": "Анна Г.",
+  "cashback": "nan",
+  "bonus": "0",
+  "round": "0",
+  "operation_sum_round": "194.0"
+ },
+ {
+  "operation": {
+   "operation_date": "28.06.2020 12:02:51",
+   "operation_sum": "-120.0",
+   "operation_currency": "RUB"
+  },
+  "payment": {
+   "payment_date": "28.06.2020",
+   "payment_sum": "-120.0",
+   "payment_currency": "RUB"
+  },
+  "card_number": "nan",
+  "status": "OK",
+  "category_name": "Переводы",
+  "category_core": "nan",
+  "description": "Кетеван Т.",
+  "cashback": "nan",
+  "bonus": "0",
+  "round": "0",
+  "operation_sum_round": "120.0"
+ },
+ {
+  "operation": {
+   "operation_date": "17.06.2020 21:13:02",
+   "operation_sum": "-200.0",
+   "operation_currency": "RUB"
+  },
+  "payment": {
+   "payment_date": "18.06.2020",
+   "payment_sum": "-200.0",
+   "payment_currency": "RUB"
+  },
+  "card_number": "nan",
+  "status": "OK",
+  "category_name": "Переводы",
+  "category_core": "nan",
+  "description": "Мария В.",
+  "cashback": "nan",
+  "bonus": "0",
+  "round": "0",
+  "operation_sum_round": "200.0"
+ },
+ {
+  "operation": {
+   "operation_date": "17.06.2020 15:44:56",
+   "operation_sum": "300.0",
+   "operation_currency": "RUB"
+  },
+  "payment": {
+   "payment_date": "17.06.2020",
+   "payment_sum": "300.0",
+   "payment_currency": "RUB"
+  },
+  "card_number": "*4556",
+  "status": "OK",
+  "category_name": "Переводы",
+  "category_core": "nan",
+  "description": "Владимир Р.",
+  "cashback": "nan",
+  "bonus": "0",
+  "round": "0",
+  "operation_sum_round": "300.0"
+ },
+ {
+  "operation": {
+   "operation_date": "15.06.2020 13:38:22",
+   "operation_sum": "-1600.0",
+   "operation_currency": "RUB"
+  },
+  "payment": {
+   "payment_date": "15.06.2020",
+   "payment_sum": "-1600.0",
+   "payment_currency": "RUB"
+  },
+  "card_number": "nan",
+  "status": "OK",
+  "category_name": "Переводы",
+  "category_core": "nan",
+  "description": "Мария В.",
+  "cashback": "nan",
+  "bonus": "0",
+  "round": "0",
+  "operation_sum_round": "1600.0"
+ },
+ {
+  "operation": {
+   "operation_date": "31.05.2020 10:41:28",
+   "operation_sum": "300.0",
+   "operation_currency": "RUB"
+  },
+  "payment": {
+   "payment_date": "31.05.2020",
+   "payment_sum": "300.0",
+   "payment_currency": "RUB"
+  },
+  "card_number": "*4556",
+  "status": "OK",
+  "category_name": "Переводы",
+  "category_core": "nan",
+  "description": "Наталья Г.",
+  "cashback": "nan",
+  "bonus": "0",
+  "round": "0",
+  "operation_sum_round": "300.0"
+ },
+ {
+  "operation": {
+   "operation_date": "29.05.2020 18:33:47",
+   "operation_sum": "300.0",
+   "operation_currency": "RUB"
+  },
+  "payment": {
+   "payment_date": "29.05.2020",
+   "payment_sum": "300.0",
+   "payment_currency": "RUB"
+  },
+  "card_number": "*4556",
+  "status": "OK",
+  "category_name": "Переводы",
+  "category_core": "nan",
+  "description": "Артем П.",
+  "cashback": "nan",
+  "bonus": "0",
+  "round": "0",
+  "operation_sum_round": "300.0"
+ },
+ {
+  "operation": {
+   "operation_date": "08.04.2020 12:25:06",
+   "operation_sum": "-340.0",
+   "operation_currency": "RUB"
+  },
+  "payment": {
+   "payment_date": "08.04.2020",
+   "payment_sum": "-340.0",
+   "payment_currency": "RUB"
+  },
+  "card_number": "nan",
+  "status": "OK",
+  "category_name": "Переводы",
+  "category_core": "nan",
+  "description": "Денис В.",
+  "cashback": "nan",
+  "bonus": "0",
+  "round": "0",
+  "operation_sum_round": "340.0"
+ },
+ {
+  "operation": {
+   "operation_date": "18.03.2020 17:05:49",
+   "operation_sum": "300.0",
+   "operation_currency": "RUB"
+  },
+  "payment": {
+   "payment_date": "18.03.2020",
+   "payment_sum": "300.0",
+   "payment_currency": "RUB"
+  },
+  "card_number": "*4556",
+  "status": "OK",
+  "category_name": "Переводы",
+  "category_core": "nan",
+  "description": "Артем П.",
+  "cashback": "nan",
+  "bonus": "0",
+  "round": "0",
+  "operation_sum_round": "300.0"
+ },
+ {
+  "operation": {
+   "operation_date": "06.03.2020 15:17:57",
+   "operation_sum": "300.0",
+   "operation_currency": "RUB"
+  },
+  "payment": {
+   "payment_date": "06.03.2020",
+   "payment_sum": "300.0",
+   "payment_currency": "RUB"
+  },
+  "card_number": "*4556",
+  "status": "OK",
+  "category_name": "Переводы",
+  "category_core": "nan",
+  "description": "Артем П.",
+  "cashback": "nan",
+  "bonus": "0",
+  "round": "0",
+  "operation_sum_round": "300.0"
+ },
+ {
+  "operation": {
+   "operation_date": "05.02.2020 23:47:00",
+   "operation_sum": "300.0",
+   "operation_currency": "RUB"
+  },
+  "payment": {
+   "payment_date": "06.02.2020",
+   "payment_sum": "300.0",
+   "payment_currency": "RUB"
+  },
+  "card_number": "*4556",
+  "status": "OK",
+  "category_name": "Переводы",
+  "category_core": "nan",
+  "description": "Артем П.",
+  "cashback": "nan",
+  "bonus": "0",
+  "round": "0",
+  "operation_sum_round": "300.0"
+ },
+ {
+  "operation": {
+   "operation_date": "28.01.2020 13:28:47",
+   "operation_sum": "300.0",
+   "operation_currency": "RUB"
+  },
+  "payment": {
+   "payment_date": "28.01.2020",
+   "payment_sum": "300.0",
+   "payment_currency": "RUB"
+  },
+  "card_number": "*4556",
+  "status": "OK",
+  "category_name": "Переводы",
+  "category_core": "nan",
+  "description": "Артем П.",
+  "cashback": "nan",
+  "bonus": "0",
+  "round": "0",
+  "operation_sum_round": "300.0"
+ },
+ {
+  "operation": {
+   "operation_date": "10.01.2020 20:05:50",
+   "operation_sum": "-300.0",
+   "operation_currency": "RUB"
+  },
+  "payment": {
+   "payment_date": "10.01.2020",
+   "payment_sum": "-300.0",
+   "payment_currency": "RUB"
+  },
+  "card_number": "nan",
+  "status": "OK",
+  "category_name": "Переводы",
+  "category_core": "nan",
+  "description": "Татьяна Р.",
+  "cashback": "nan",
+  "bonus": "0",
+  "round": "0",
+  "operation_sum_round": "300.0"
+ },
+ {
+  "operation": {
+   "operation_date": "24.12.2019 19:16:06",
+   "operation_sum": "-968.0",
+   "operation_currency": "RUB"
+  },
+  "payment": {
+   "payment_date": "24.12.2019",
+   "payment_sum": "-968.0",
+   "payment_currency": "RUB"
+  },
+  "card_number": "nan",
+  "status": "OK",
+  "category_name": "Переводы",
+  "category_core": "nan",
+  "description": "Константин Л.",
+  "cashback": "nan",
+  "bonus": "0",
+  "round": "0",
+  "operation_sum_round": "968.0"
+ },
+ {
+  "operation": {
+   "operation_date": "21.11.2019 15:07:21",
+   "operation_sum": "3000.0",
+   "operation_currency": "RUB"
+  },
+  "payment": {
+   "payment_date": "21.11.2019",
+   "payment_sum": "3000.0",
+   "payment_currency": "RUB"
+  },
+  "card_number": "*4556",
+  "status": "OK",
+  "category_name": "Переводы",
+  "category_core": "nan",
+  "description": "Иван С.",
+  "cashback": "nan",
+  "bonus": "0",
+  "round": "0",
+  "operation_sum_round": "3000.0"
+ },
+ {
+  "operation": {
+   "operation_date": "08.11.2019 12:39:41",
+   "operation_sum": "-3000.0",
+   "operation_currency": "RUB"
+  },
+  "payment": {
+   "payment_date": "08.11.2019",
+   "payment_sum": "-3000.0",
+   "payment_currency": "RUB"
+  },
+  "card_number": "nan",
+  "status": "OK",
+  "category_name": "Переводы",
+  "category_core": "nan",
+  "description": "Иван С.",
+  "cashback": "nan",
+  "bonus": "0",
+  "round": "0",
+  "operation_sum_round": "3000.0"
+ },
+ {
+  "operation": {
+   "operation_date": "17.10.2019 12:07:46",
+   "operation_sum": "24000.0",
+   "operation_currency": "RUB"
+  },
+  "payment": {
+   "payment_date": "17.10.2019",
+   "payment_sum": "24000.0",
+   "payment_currency": "RUB"
+  },
+  "card_number": "*4556",
+  "status": "OK",
+  "category_name": "Переводы",
+  "category_core": "nan",
+  "description": "Иван С.",
+  "cashback": "nan",
+  "bonus": "0",
+  "round": "0",
+  "operation_sum_round": "24000.0"
+ },
+ {
+  "operation": {
+   "operation_date": "08.10.2019 16:40:07",
+   "operation_sum": "-24000.0",
+   "operation_currency": "RUB"
+  },
+  "payment": {
+   "payment_date": "08.10.2019",
+   "payment_sum": "-24000.0",
+   "payment_currency": "RUB"
+  },
+  "card_number": "nan",
+  "status": "OK",
+  "category_name": "Переводы",
+  "category_core": "nan",
+  "description": "Иван С.",
+  "cashback": "nan",
+  "bonus": "0",
+  "round": "0",
+  "operation_sum_round": "24000.0"
+ },
+ {
+  "operation": {
+   "operation_date": "03.10.2019 14:30:30",
+   "operation_sum": "-250.0",
+   "operation_currency": "RUB"
+  },
+  "payment": {
+   "payment_date": "03.10.2019",
+   "payment_sum": "-250.0",
+   "payment_currency": "RUB"
+  },
+  "card_number": "nan",
+  "status": "OK",
+  "category_name": "Переводы",
+  "category_core": "nan",
+  "description": "Дарья И.",
+  "cashback": "nan",
+  "bonus": "0",
+  "round": "0",
+  "operation_sum_round": "250.0"
+ },
+ {
+  "operation": {
+   "operation_date": "01.10.2019 10:25:54",
+   "operation_sum": "-93.0",
+   "operation_currency": "RUB"
+  },
+  "payment": {
+   "payment_date": "01.10.2019",
+   "payment_sum": "-93.0",
+   "payment_currency": "RUB"
+  },
+  "card_number": "nan",
+  "status": "OK",
+  "category_name": "Переводы",
+  "category_core": "nan",
+  "description": "Алексей В.",
+  "cashback": "nan",
+  "bonus": "0",
+  "round": "0",
+  "operation_sum_round": "93.0"
+ },
+ {
+  "operation": {
+   "operation_date": "18.09.2019 14:17:28",
+   "operation_sum": "-20.0",
+   "operation_currency": "RUB"
+  },
+  "payment": {
+   "payment_date": "18.09.2019",
+   "payment_sum": "-20.0",
+   "payment_currency": "RUB"
+  },
+  "card_number": "nan",
+  "status": "OK",
+  "category_name": "Переводы",
+  "category_core": "nan",
+  "description": "Авазбек К.",
+  "cashback": "nan",
+  "bonus": "0",
+  "round": "0",
+  "operation_sum_round": "20.0"
+ },
+ {
+  "operation": {
+   "operation_date": "11.09.2019 20:29:14",
+   "operation_sum": "-10000.0",
+   "operation_currency": "RUB"
+  },
+  "payment": {
+   "payment_date": "11.09.2019",
+   "payment_sum": "-10000.0",
+   "payment_currency": "RUB"
+  },
+  "card_number": "nan",
+  "status": "OK",
+  "category_name": "Переводы",
+  "category_core": "nan",
+  "description": "Иван С.",
+  "cashback": "nan",
+  "bonus": "0",
+  "round": "0",
+  "operation_sum_round": "10000.0"
+ },
+ {
+  "operation": {
+   "operation_date": "09.09.2019 17:36:22",
+   "operation_sum": "-3382.5",
+   "operation_currency": "RUB"
+  },
+  "payment": {
+   "payment_date": "09.09.2019",
+   "payment_sum": "-3382.5",
+   "payment_currency": "RUB"
+  },
+  "card_number": "nan",
+  "status": "OK",
+  "category_name": "Переводы",
+  "category_core": "nan",
+  "description": "Екатерина В.",
+  "cashback": "nan",
+  "bonus": "0",
+  "round": "0",
+  "operation_sum_round": "3382.5"
+ },
+ {
+  "operation": {
+   "operation_date": "01.09.2019 18:18:58",
+   "operation_sum": "-39000.0",
+   "operation_currency": "RUB"
+  },
+  "payment": {
+   "payment_date": "01.09.2019",
+   "payment_sum": "-39000.0",
+   "payment_currency": "RUB"
+  },
+  "card_number": "nan",
+  "status": "OK",
+  "category_name": "Переводы",
+  "category_core": "nan",
+  "description": "Никита Ж.",
+  "cashback": "nan",
+  "bonus": "0",
+  "round": "0",
+  "operation_sum_round": "39000.0"
+ },
+ {
+  "operation": {
+   "operation_date": "22.08.2019 14:43:11",
+   "operation_sum": "-250.0",
+   "operation_currency": "RUB"
+  },
+  "payment": {
+   "payment_date": "22.08.2019",
+   "payment_sum": "-250.0",
+   "payment_currency": "RUB"
+  },
+  "card_number": "nan",
+  "status": "OK",
+  "category_name": "Переводы",
+  "category_core": "nan",
+  "description": "Елена Д.",
+  "cashback": "nan",
+  "bonus": "0",
+  "round": "0",
+  "operation_sum_round": "250.0"
+ },
+ {
+  "operation": {
+   "operation_date": "19.08.2019 11:17:14",
+   "operation_sum": "-100.0",
+   "operation_currency": "RUB"
+  },
+  "payment": {
+   "payment_date": "19.08.2019",
+   "payment_sum": "-100.0",
+   "payment_currency": "RUB"
+  },
+  "card_number": "nan",
+  "status": "OK",
+  "category_name": "Переводы",
+  "category_core": "nan",
+  "description": "Иван С.",
+  "cashback": "nan",
+  "bonus": "0",
+  "round": "0",
+  "operation_sum_round": "100.0"
+ },
+ {
+  "operation": {
+   "operation_date": "19.08.2019 10:55:21",
+   "operation_sum": "-100.0",
+   "operation_currency": "RUB"
+  },
+  "payment": {
+   "payment_date": "19.08.2019",
+   "payment_sum": "-100.0",
+   "payment_currency": "RUB"
+  },
+  "card_number": "nan",
+  "status": "OK",
+  "category_name": "Переводы",
+  "category_core": "nan",
+  "description": "Иван С.",
+  "cashback": "nan",
+  "bonus": "0",
+  "round": "0",
+  "operation_sum_round": "100.0"
+ },
+ {
+  "operation": {
+   "operation_date": "31.07.2019 14:45:52",
+   "operation_sum": "-126.0",
+   "operation_currency": "RUB"
+  },
+  "payment": {
+   "payment_date": "31.07.2019",
+   "payment_sum": "-126.0",
+   "payment_currency": "RUB"
+  },
+  "card_number": "nan",
+  "status": "OK",
+  "category_name": "Переводы",
+  "category_core": "nan",
+  "description": "Виталий Г.",
+  "cashback": "nan",
+  "bonus": "0",
+  "round": "0",
+  "operation_sum_round": "126.0"
+ },
+ {
+  "operation": {
+   "operation_date": "30.07.2019 16:29:41",
+   "operation_sum": "-27800.0",
+   "operation_currency": "RUB"
+  },
+  "payment": {
+   "payment_date": "30.07.2019",
+   "payment_sum": "-27800.0",
+   "payment_currency": "RUB"
+  },
+  "card_number": "nan",
+  "status": "OK",
+  "category_name": "Переводы",
+  "category_core": "nan",
+  "description": "Константин Л.",
+  "cashback": "nan",
+  "bonus": "0",
+  "round": "0",
+  "operation_sum_round": "27800.0"
+ },
+ {
+  "operation": {
+   "operation_date": "27.06.2019 12:53:17",
+   "operation_sum": "-20000.0",
+   "operation_currency": "RUB"
+  },
+  "payment": {
+   "payment_date": "27.06.2019",
+   "payment_sum": "-20000.0",
+   "payment_currency": "RUB"
+  },
+  "card_number": "nan",
+  "status": "OK",
+  "category_name": "Переводы",
+  "category_core": "nan",
+  "description": "Ксения К.",
+  "cashback": "nan",
+  "bonus": "0",
+  "round": "0",
+  "operation_sum_round": "20000.0"
+ },
+ {
+  "operation": {
+   "operation_date": "13.06.2019 19:41:33",
+   "operation_sum": "-300.0",
+   "operation_currency": "RUB"
+  },
+  "payment": {
+   "payment_date": "13.06.2019",
+   "payment_sum": "-300.0",
+   "payment_currency": "RUB"
+  },
+  "card_number": "nan",
+  "status": "OK",
+  "category_name": "Переводы",
+  "category_core": "nan",
+  "description": "Мария Ф.",
+  "cashback": "nan",
+  "bonus": "0",
+  "round": "0",
+  "operation_sum_round": "300.0"
+ },
+ {
+  "operation": {
+   "operation_date": "12.06.2019 20:00:33",
+   "operation_sum": "-700.0",
+   "operation_currency": "RUB"
+  },
+  "payment": {
+   "payment_date": "12.06.2019",
+   "payment_sum": "-700.0",
+   "payment_currency": "RUB"
+  },
+  "card_number": "nan",
+  "status": "OK",
+  "category_name": "Переводы",
+  "category_core": "nan",
+  "description": "Дмитрий Р.",
+  "cashback": "nan",
+  "bonus": "0",
+  "round": "0",
+  "operation_sum_round": "700.0"
+ },
+ {
+  "operation": {
+   "operation_date": "30.05.2019 22:56:46",
+   "operation_sum": "-1600.0",
+   "operation_currency": "RUB"
+  },
+  "payment": {
+   "payment_date": "31.05.2019",
+   "payment_sum": "-1600.0",
+   "payment_currency": "RUB"
+  },
+  "card_number": "nan",
+  "status": "OK",
+  "category_name": "Переводы",
+  "category_core": "nan",
+  "description": "Антон А.",
+  "cashback": "nan",
+  "bonus": "0",
+  "round": "0",
+  "operation_sum_round": "1600.0"
+ },
+ {
+  "operation": {
+   "operation_date": "15.05.2019 12:31:39",
+   "operation_sum": "-19000.0",
+   "operation_currency": "RUB"
+  },
+  "payment": {
+   "payment_date": "15.05.2019",
+   "payment_sum": "-19000.0",
+   "payment_currency": "RUB"
+  },
+  "card_number": "nan",
+  "status": "OK",
+  "category_name": "Переводы",
+  "category_core": "nan",
+  "description": "Степан К.",
+  "cashback": "nan",
+  "bonus": "0",
+  "round": "0",
+  "operation_sum_round": "19000.0"
+ },
+ {
+  "operation": {
+   "operation_date": "01.05.2019 15:00:42",
+   "operation_sum": "-60000.0",
+   "operation_currency": "RUB"
+  },
+  "payment": {
+   "payment_date": "01.05.2019",
+   "payment_sum": "-60000.0",
+   "payment_currency": "RUB"
+  },
+  "card_number": "nan",
+  "status": "OK",
+  "category_name": "Переводы",
+  "category_core": "nan",
+  "description": "Сергей З.",
+  "cashback": "nan",
+  "bonus": "0",
+  "round": "0",
+  "operation_sum_round": "60000.0"
+ },
+ {
+  "operation": {
+   "operation_date": "29.04.2019 15:35:53",
+   "operation_sum": "-200.0",
+   "operation_currency": "RUB"
+  },
+  "payment": {
+   "payment_date": "29.04.2019",
+   "payment_sum": "-200.0",
+   "payment_currency": "RUB"
+  },
+  "card_number": "nan",
+  "status": "OK",
+  "category_name": "Переводы",
+  "category_core": "nan",
+  "description": "Сергей З.",
+  "cashback": "nan",
+  "bonus": "0",
+  "round": "0",
+  "operation_sum_round": "200.0"
+ },
+ {
+  "operation": {
+   "operation_date": "13.04.2019 13:38:45",
+   "operation_sum": "-200.0",
+   "operation_currency": "RUB"
+  },
+  "payment": {
+   "payment_date": "13.04.2019",
+   "payment_sum": "-200.0",
+   "payment_currency": "RUB"
+  },
+  "card_number": "nan",
+  "status": "OK",
+  "category_name": "Переводы",
+  "category_core": "nan",
+  "description": "Сергей З.",
+  "cashback": "nan",
+  "bonus": "0",
+  "round": "0",
+  "operation_sum_round": "200.0"
+ },
+ {
+  "operation": {
+   "operation_date": "12.04.2019 10:49:07",
+   "operation_sum": "-3400.0",
+   "operation_currency": "RUB"
+  },
+  "payment": {
+   "payment_date": "12.04.2019",
+   "payment_sum": "-3400.0",
+   "payment_currency": "RUB"
+  },
+  "card_number": "nan",
+  "status": "OK",
+  "category_name": "Переводы",
+  "category_core": "nan",
+  "description": "Екатерина В.",
+  "cashback": "nan",
+  "bonus": "0",
+  "round": "0",
+  "operation_sum_round": "3400.0"
+ },
+ {
+  "operation": {
+   "operation_date": "31.03.2019 18:06:50",
+   "operation_sum": "-260.0",
+   "operation_currency": "RUB"
+  },
+  "payment": {
+   "payment_date": "31.03.2019",
+   "payment_sum": "-260.0",
+   "payment_currency": "RUB"
+  },
+  "card_number": "nan",
+  "status": "OK",
+  "category_name": "Переводы",
+  "category_core": "nan",
+  "description": "Сергей З.",
+  "cashback": "nan",
+  "bonus": "0",
+  "round": "0",
+  "operation_sum_round": "260.0"
+ },
+ {
+  "operation": {
+   "operation_date": "13.03.2019 18:56:25",
+   "operation_sum": "-160.0",
+   "operation_currency": "RUB"
+  },
+  "payment": {
+   "payment_date": "13.03.2019",
+   "payment_sum": "-160.0",
+   "payment_currency": "RUB"
+  },
+  "card_number": "nan",
+  "status": "OK",
+  "category_name": "Переводы",
+  "category_core": "nan",
+  "description": "Сергей З.",
+  "cashback": "nan",
+  "bonus": "0",
+  "round": "0",
+  "operation_sum_round": "160.0"
+ },
+ {
+  "operation": {
+   "operation_date": "22.02.2019 16:17:19",
+   "operation_sum": "-2280.0",
+   "operation_currency": "RUB"
+  },
+  "payment": {
+   "payment_date": "22.02.2019",
+   "payment_sum": "-2280.0",
+   "payment_currency": "RUB"
+  },
+  "card_number": "nan",
+  "status": "OK",
+  "category_name": "Переводы",
+  "category_core": "nan",
+  "description": "Владислав Н.",
+  "cashback": "nan",
+  "bonus": "0",
+  "round": "0",
+  "operation_sum_round": "2280.0"
+ },
+ {
+  "operation": {
+   "operation_date": "14.02.2019 00:29:01",
+   "operation_sum": "-800.0",
+   "operation_currency": "RUB"
+  },
+  "payment": {
+   "payment_date": "14.02.2019",
+   "payment_sum": "-800.0",
+   "payment_currency": "RUB"
+  },
+  "card_number": "nan",
+  "status": "OK",
+  "category_name": "Переводы",
+  "category_core": "nan",
+  "description": "Константин Л.",
+  "cashback": "nan",
+  "bonus": "0",
+  "round": "0",
+  "operation_sum_round": "800.0"
+ },
+ {
+  "operation": {
+   "operation_date": "09.02.2019 12:06:32",
+   "operation_sum": "-200.0",
+   "operation_currency": "RUB"
+  },
+  "payment": {
+   "payment_date": "09.02.2019",
+   "payment_sum": "-200.0",
+   "payment_currency": "RUB"
+  },
+  "card_number": "nan",
+  "status": "OK",
+  "category_name": "Переводы",
+  "category_core": "nan",
+  "description": "Константин Л.",
+  "cashback": "nan",
+  "bonus": "0",
+  "round": "0",
+  "operation_sum_round": "200.0"
+ },
+ {
+  "operation": {
+   "operation_date": "17.01.2019 18:40:56",
+   "operation_sum": "-30000.0",
+   "operation_currency": "RUB"
+  },
+  "payment": {
+   "payment_date": "17.01.2019",
+   "payment_sum": "-30000.0",
+   "payment_currency": "RUB"
+  },
+  "card_number": "nan",
+  "status": "OK",
+  "category_name": "Переводы",
+  "category_core": "nan",
+  "description": "Иван С.",
+  "cashback": "nan",
+  "bonus": "0",
+  "round": "0",
+  "operation_sum_round": "30000.0"
+ },
+ {
+  "operation": {
+   "operation_date": "09.01.2019 21:39:30",
+   "operation_sum": "-5000.0",
+   "operation_currency": "RUB"
+  },
+  "payment": {
+   "payment_date": "10.01.2019",
+   "payment_sum": "-5000.0",
+   "payment_currency": "RUB"
+  },
+  "card_number": "nan",
+  "status": "OK",
+  "category_name": "Переводы",
+  "category_core": "nan",
+  "description": "Сергей З.",
+  "cashback": "nan",
+  "bonus": "0",
+  "round": "0",
+  "operation_sum_round": "5000.0"
+ },
+ {
+  "operation": {
+   "operation_date": "09.01.2019 21:38:04",
+   "operation_sum": "-35000.0",
+   "operation_currency": "RUB"
+  },
+  "payment": {
+   "payment_date": "10.01.2019",
+   "payment_sum": "-35000.0",
+   "payment_currency": "RUB"
+  },
+  "card_number": "nan",
+  "status": "OK",
+  "category_name": "Переводы",
+  "category_core": "nan",
+  "description": "Иван С.",
+  "cashback": "nan",
+  "bonus": "0",
+  "round": "0",
+  "operation_sum_round": "35000.0"
+ },
+ {
+  "operation": {
+   "operation_date": "29.12.2018 23:10:23",
+   "operation_sum": "-70000.0",
+   "operation_currency": "RUB"
+  },
+  "payment": {
+   "payment_date": "30.12.2018",
+   "payment_sum": "-70000.0",
+   "payment_currency": "RUB"
+  },
+  "card_number": "nan",
+  "status": "OK",
+  "category_name": "Переводы",
+  "category_core": "nan",
+  "description": "Иван С.",
+  "cashback": "nan",
+  "bonus": "0",
+  "round": "0",
+  "operation_sum_round": "70000.0"
+ },
+ {
+  "operation": {
+   "operation_date": "25.12.2018 09:21:48",
+   "operation_sum": "-5000.0",
+   "operation_currency": "RUB"
+  },
+  "payment": {
+   "payment_date": "25.12.2018",
+   "payment_sum": "-5000.0",
+   "payment_currency": "RUB"
+  },
+  "card_number": "nan",
+  "status": "OK",
+  "category_name": "Переводы",
+  "category_core": "nan",
+  "description": "Иван С.",
+  "cashback": "nan",
+  "bonus": "0",
+  "round": "0",
+  "operation_sum_round": "5000.0"
+ },
+ {
+  "operation": {
+   "operation_date": "22.12.2018 21:52:33",
+   "operation_sum": "-10000.0",
+   "operation_currency": "RUB"
+  },
+  "payment": {
+   "payment_date": "23.12.2018",
+   "payment_sum": "-10000.0",
+   "payment_currency": "RUB"
+  },
+  "card_number": "nan",
+  "status": "OK",
+  "category_name": "Переводы",
+  "category_core": "nan",
+  "description": "Иван С.",
+  "cashback": "nan",
+  "bonus": "0",
+  "round": "0",
+  "operation_sum_round": "10000.0"
+ },
+ {
+  "operation": {
+   "operation_date": "17.12.2018 12:29:23",
+   "operation_sum": "-2100.0",
+   "operation_currency": "RUB"
+  },
+  "payment": {
+   "payment_date": "17.12.2018",
+   "payment_sum": "-2100.0",
+   "payment_currency": "RUB"
+  },
+  "card_number": "nan",
+  "status": "OK",
+  "category_name": "Переводы",
+  "category_core": "nan",
+  "description": "Ксения К.",
+  "cashback": "nan",
+  "bonus": "0",
+  "round": "0",
+  "operation_sum_round": "2100.0"
+ },
+ {
+  "operation": {
+   "operation_date": "16.10.2018 20:56:20",
+   "operation_sum": "-500.0",
+   "operation_currency": "RUB"
+  },
+  "payment": {
+   "payment_date": "16.10.2018",
+   "payment_sum": "-500.0",
+   "payment_currency": "RUB"
+  },
+  "card_number": "nan",
+  "status": "OK",
+  "category_name": "Переводы",
+  "category_core": "nan",
+  "description": "Ксения К.",
+  "cashback": "nan",
+  "bonus": "0",
+  "round": "0",
+  "operation_sum_round": "500.0"
+ },
+ {
+  "operation": {
+   "operation_date": "01.10.2018 11:53:44",
+   "operation_sum": "-90000.0",
+   "operation_currency": "RUB"
+  },
+  "payment": {
+   "payment_date": "01.10.2018",
+   "payment_sum": "-90000.0",
+   "payment_currency": "RUB"
+  },
+  "card_number": "nan",
+  "status": "OK",
+  "category_name": "Переводы",
+  "category_core": "nan",
+  "description": "Иван С.",
+  "cashback": "nan",
+  "bonus": "0",
+  "round": "0",
+  "operation_sum_round": "90000.0"
+ },
+ {
+  "operation": {
+   "operation_date": "27.07.2018 21:43:58",
+   "operation_sum": "-157.0",
+   "operation_currency": "RUB"
+  },
+  "payment": {
+   "payment_date": "28.07.2018",
+   "payment_sum": "-157.0",
+   "payment_currency": "RUB"
+  },
+  "card_number": "nan",
+  "status": "OK",
+  "category_name": "Переводы",
+  "category_core": "nan",
+  "description": "Михаил С.",
+  "cashback": "nan",
+  "bonus": "0",
+  "round": "0",
+  "operation_sum_round": "157.0"
+ },
+ {
+  "operation": {
+   "operation_date": "21.07.2018 15:22:04",
+   "operation_sum": "-5600.0",
+   "operation_currency": "RUB"
+  },
+  "payment": {
+   "payment_date": "21.07.2018",
+   "payment_sum": "-5600.0",
+   "payment_currency": "RUB"
+  },
+  "card_number": "nan",
+  "status": "OK",
+  "category_name": "Переводы",
+  "category_core": "nan",
+  "description": "Дарья Ч.",
+  "cashback": "nan",
+  "bonus": "0",
+  "round": "0",
+  "operation_sum_round": "5600.0"
+ },
+ {
+  "operation": {
+   "operation_date": "20.07.2018 16:30:28",
+   "operation_sum": "-4000.0",
+   "operation_currency": "RUB"
+  },
+  "payment": {
+   "payment_date": "20.07.2018",
+   "payment_sum": "-4000.0",
+   "payment_currency": "RUB"
+  },
+  "card_number": "nan",
+  "status": "OK",
+  "category_name": "Переводы",
+  "category_core": "nan",
+  "description": "Дарья Ч.",
+  "cashback": "nan",
+  "bonus": "0",
+  "round": "0",
+  "operation_sum_round": "4000.0"
+ },
+ {
+  "operation": {
+   "operation_date": "20.07.2018 16:29:04",
+   "operation_sum": "-3000.0",
+   "operation_currency": "RUB"
+  },
+  "payment": {
+   "payment_date": "20.07.2018",
+   "payment_sum": "-3000.0",
+   "payment_currency": "RUB"
+  },
+  "card_number": "nan",
+  "status": "OK",
+  "category_name": "Переводы",
+  "category_core": "nan",
+  "description": "Дарья Ч.",
+  "cashback": "nan",
+  "bonus": "0",
+  "round": "0",
+  "operation_sum_round": "3000.0"
+ },
+ {
+  "operation": {
+   "operation_date": "06.06.2018 11:05:01",
+   "operation_sum": "-10000.0",
+   "operation_currency": "RUB"
+  },
+  "payment": {
+   "payment_date": "06.06.2018",
+   "payment_sum": "-10000.0",
+   "payment_currency": "RUB"
+  },
+  "card_number": "nan",
+  "status": "OK",
+  "category_name": "Переводы",
+  "category_core": "nan",
+  "description": "Иван Ф.",
+  "cashback": "nan",
+  "bonus": "0",
+  "round": "0",
+  "operation_sum_round": "10000.0"
+ },
+ {
+  "operation": {
+   "operation_date": "03.06.2018 14:19:08",
+   "operation_sum": "-22000.0",
+   "operation_currency": "RUB"
+  },
+  "payment": {
+   "payment_date": "03.06.2018",
+   "payment_sum": "-22000.0",
+   "payment_currency": "RUB"
+  },
+  "card_number": "nan",
+  "status": "OK",
+  "category_name": "Переводы",
+  "category_core": "nan",
+  "description": "Константин Ф.",
+  "cashback": "nan",
+  "bonus": "0",
+  "round": "0",
+  "operation_sum_round": "22000.0"
+ },
+ {
+  "operation": {
+   "operation_date": "01.05.2018 17:07:55",
+   "operation_sum": "-600.0",
+   "operation_currency": "RUB"
+  },
+  "payment": {
+   "payment_date": "01.05.2018",
+   "payment_sum": "-600.0",
+   "payment_currency": "RUB"
+  },
+  "card_number": "nan",
+  "status": "OK",
+  "category_name": "Переводы",
+  "category_core": "nan",
+  "description": "Константин Ф.",
+  "cashback": "nan",
+  "bonus": "0",
+  "round": "0",
+  "operation_sum_round": "600.0"
+ },
+ {
+  "operation": {
+   "operation_date": "23.02.2018 16:36:12",
+   "operation_sum": "-7000.0",
+   "operation_currency": "RUB"
+  },
+  "payment": {
+   "payment_date": "23.02.2018",
+   "payment_sum": "-7000.0",
+   "payment_currency": "RUB"
+  },
+  "card_number": "nan",
+  "status": "OK",
+  "category_name": "Переводы",
+  "category_core": "nan",
+  "description": "Иван Ф.",
+  "cashback": "nan",
+  "bonus": "0",
+  "round": "0",
+  "operation_sum_round": "7000.0"
+ },
+ {
+  "operation": {
+   "operation_date": "17.01.2018 13:24:11",
+   "operation_sum": "-4350.0",
+   "operation_currency": "RUB"
+  },
+  "payment": {
+   "payment_date": "17.01.2018",
+   "payment_sum": "-4350.0",
+   "payment_currency": "RUB"
+  },
+  "card_number": "nan",
+  "status": "OK",
+  "category_name": "Переводы",
+  "category_core": "nan",
+  "description": "Иван Ф.",
+  "cashback": "nan",
+  "bonus": "0",
+  "round": "0",
+  "operation_sum_round": "4350.0"
+ }
+]
