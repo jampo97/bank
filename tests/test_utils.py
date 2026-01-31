@@ -1,9 +1,12 @@
+import json
+import os
+from pathlib import Path
 from unittest.mock import patch
 
 import pytest
 from twelvedata.exceptions import InvalidApiKeyError
 
-from src.utils import exchange_rate, stock_hehe
+from src.utils import exchange_rate, stock_hehe, user_settings
 
 
 @pytest.fixture()
@@ -42,16 +45,17 @@ def test_exchange_rate(mock_get, info_cur: list[dict], all_trans: list[dict]) ->
     mock_get.assert_any_call("https://www.cbr-xml-daily.ru/daily_json.js")
 
 
-# @patch('src.views.stock_hehe')
-# @patch('src.views.exchange_rate')
-# def test_user_settings(mock_exchange, mock_stock) -> None:
-#     mock_exchange.return_value = "exchange"
-#     mock_stock.return_value = "stock"
-#     user_settings()
-#     with open("../data/user_settings.json", 'r', encoding="utf-8") as file:
-#         result = json.load(file)
-#         assert result == {"stocks_hehe": "stock",
-#                           "user_currencies": "exchange", }
+@patch('src.utils.stock_hehe')
+@patch('src.utils.exchange_rate')
+def test_user_settings(mock_exchange, mock_stock) -> None:
+    mock_exchange.return_value = "exchange"
+    mock_stock.return_value = "stock"
+    user_settings()
+    filename = os.path.join(Path(__file__).resolve().parents[1], "data", "user_settings.json")
+    with open(filename, 'r', encoding="utf-8") as file:
+        result = json.load(file)
+        assert result == {"stocks_hehe": "stock",
+                          "user_currencies": "exchange"}
 
 
 # Тест где патчим TDClient и мокаем результат

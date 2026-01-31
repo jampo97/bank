@@ -1,41 +1,4 @@
 {
- "stocks_hehe": [
-  {
-   "price": "248.03999",
-   "stock": "AAPL"
-  },
-  {
-   "price": "239.16000",
-   "stock": "AMZN"
-  },
-  {
-   "price": "327.92999",
-   "stock": "GOOGL"
-  },
-  {
-   "price": "465.95001",
-   "stock": "MSFT"
-  },
-  {
-   "price": "449.06000",
-   "stock": "TSLA"
-  }
- ],
- "user_currencies": [
-  {
-   "name": "Доллар США",
-   "rate": 75.9246,
-   "currency": "USD"
-  },
-  {
-   "name": "Юань",
-   "rate": 10.8724,
-   "currency": "CNY"
-  },
-  {
-   "name": "Евро",
-   "rate": 89.0589,
-   "currency": "EUR"
-  }
- ]
+ "stocks_hehe": "stock",
+ "user_currencies": "exchange"
 }

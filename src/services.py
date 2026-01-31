@@ -3,6 +3,7 @@ import logging
 import os
 import re
 from functools import wraps
+from pathlib import Path
 
 from src.excel_reader import excel_reader
 
@@ -19,8 +20,8 @@ def my_decorator_json_file(func):
     @wraps(func)
     def wrapper(*args, **kwargs):
         data = func(*args, **kwargs)
-
-        with open(f"../data/{func.__name__}.json", "w", encoding="utf-8") as f:
+        filename = os.path.join(Path(__file__).resolve().parents[1], "data", f"{func.__name__}.json")
+        with open(filename, "w", encoding="utf-8") as f:
             try:
                 json.dump(data, f, ensure_ascii=False, indent=1)
                 my_logger.info(f"Результат функции {func.__name__} перенесен в json")

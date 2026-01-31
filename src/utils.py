@@ -1,6 +1,7 @@
 import json
 import logging
 import os
+from pathlib import Path
 
 import requests
 from dotenv import load_dotenv
@@ -67,8 +68,8 @@ def exchange_rate(all_currency: list | None, all_trans: list[dict] | None) -> li
             # формируем список из всех используемых валют + (USD и EUR) - (RUB)
             for transaction in all_trans:
                 if (
-                    transaction["payment"]["payment_currency"] not in all_currency
-                    and transaction["payment"]["payment_currency"] != "RUB"
+                        transaction["payment"]["payment_currency"] not in all_currency
+                        and transaction["payment"]["payment_currency"] != "RUB"
                 ):
                     all_currency.append(transaction["payment"]["payment_currency"])
             all_currency.extend(["USD", "EUR"])  # добавляем валюты через запятую
@@ -111,14 +112,19 @@ def user_settings() -> None:
 
     my_logger.info("Старт функции user_settings")
 
+    user_stocks = ["AAPL", "AMZN", "GOOGL", "MSFT", "TSLA"]  # введите тикеры акций для проверки
+    all_cur = ["USD", "CNY", "EUR"]
+    excel_file_name = "operations.xlsx"
+    all_transactions = excel_reader(excel_file_name)
+
     # Формат вывода данных
     data = {
         "stocks_hehe": stock_hehe(user_stocks),
         "user_currencies": exchange_rate(all_cur, all_transactions),
     }
     my_logger.info("Данные для функции получены")
-
-    with open("../data/user_settings.json", "w", encoding="utf-8") as f:
+    filename = os.path.join(Path(__file__).resolve().parents[1], "data", "user_settings.json")
+    with open(filename, "w", encoding="utf-8") as f:
         try:
             json.dump(data, f, ensure_ascii=False, indent=1)
         except TypeError:
